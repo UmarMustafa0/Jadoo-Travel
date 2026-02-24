@@ -1,0 +1,150 @@
+/* ================= GLOBAL ================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fffaf5;
+}
+
+.container {
+  width: 85%;
+  margin: auto;
+}
+
+/* ================= NAVBAR ================= */
+
+.header {
+  padding: 25px 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #000;
+}
+
+.nav-links a {
+  margin-right: 30px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.btn-sign {
+  padding: 8px 18px;
+  border-radius: 5px;
+  border: 1px solid #000;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  padding: 60px 0;
+  position: relative;
+}
+
+.hero-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LEFT TEXT */
+
+.hero-text {
+  max-width: 500px;
+}
+
+.subtitle {
+  color: #ff6b00;
+  font-weight: 600;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.hero-text h1 {
+  font-family: 'Volkhov', serif;
+  font-size: 64px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  color: #1e1e2f;
+}
+
+.description {
+  color: #555;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* BUTTONS */
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+}
+
+.btn-primary {
+  padding: 14px 28px;
+  background: #ff6b00;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-right: 25px;
+  font-weight: 600;
+}
+
+.play-demo {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.play-circle {
+  width: 45px;
+  height: 45px;
+  background: #ff6b00;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+}
+
+/* RIGHT IMAGE */
+
+.hero-image img {
+  width: 500px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+  .hero-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image img {
+    width: 350px;
+    margin-top: 40px;
+  }
+
+  .hero-text h1 {
+    font-size: 42px;
+  }
+}
